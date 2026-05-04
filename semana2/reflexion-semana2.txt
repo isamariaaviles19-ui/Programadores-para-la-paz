@@ -1,0 +1,7 @@
+saber usar la terminal es fundamental ya que permite gestionar archivos y navegar por el sistema
+con mayor rapidez y eficiencia que una interfaz grafica.Al consumir menos recursos ,ofrece un control
+total sobre el entorno de trabajo. Ademas ,es el pilar basico para utilizar herrmientas esenciales como Git
+,gestores de paquetes y configuracion avanzadas que no suelen estar disponible en medios visuales.
+Saber usar la linea de comandos no solo automatiza tareas 
+si no que tambien da uso a la compresion mas profunda de como funciona el sistema donde corre tu codigo.
+
